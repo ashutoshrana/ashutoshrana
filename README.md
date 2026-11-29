@@ -32,6 +32,10 @@ In [OpenMAIC PR #554](https://github.com/THU-MAIC/OpenMAIC/pull/554/files), I up
 
 [Other upstream contributions and historical projects](https://github.com/ashutoshrana/ashutoshrana/blob/main/CONTRIBUTIONS.md)
 
+## Business continuity and disaster recovery
+
+I contributed to the multi-site design described in [Bridging Between BC and DR with Component Evolution Process](https://priorart.ip.com/IPCOM/000195172), published in *The IP.com Journal* on April 22, 2010 (IPCOM000195172D).
+
 ## Books and chapters
 
 ### Published books
@@ -94,7 +98,7 @@ In [OpenMAIC PR #554](https://github.com/THU-MAIC/OpenMAIC/pull/554/files), I up
 
 </details>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashutoshrana-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/ashutoshr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashutoshr-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/ashutoshr/)
 [![Medium](https://img.shields.io/badge/Medium-@rana.ashutosh-black?style=flat&logo=medium)](https://medium.com/@rana.ashutosh)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-citations-4285F4?style=flat&logo=google-scholar)](https://scholar.google.co.in/citations?user=51PebpQAAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--5838--1204-A6CE39?style=flat&logo=orcid)](https://orcid.org/0009-0007-5838-1204)
