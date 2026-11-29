@@ -1,15 +1,19 @@
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashutoshrana-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/ashutoshr)
-[![Medium](https://img.shields.io/badge/Medium-@rana.ashutosh-black?style=flat&logo=medium)](https://medium.com/@rana.ashutosh)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-citations-4285F4?style=flat&logo=google-scholar)](https://scholar.google.co.in/citations?user=51PebpQAAAAJ)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--5838--1204-A6CE39?style=flat&logo=orcid)](https://orcid.org/0009-0007-5838-1204)
-
 # Enterprise AI tools and integration patterns
 
-I build libraries for retrieval access boundaries, pre-action policy checks, reliable integration, and voice handoffs. Start with the specific boundary your application needs to enforce.
+I build tools that control which records an AI application can retrieve, check permissions before it takes action, and keep enterprise systems in sync when requests are retried.
 
-**New to these projects?** Read the [project guide](PROJECT_GUIDE.md) for a package
-comparison, installation commands, practical use cases, and how the libraries can
-work together.
+[Try the demo](#try-the-retrieval-demo) · [Project guide](https://github.com/ashutoshrana/ashutoshrana/blob/main/PROJECT_GUIDE.md) · [Books and chapters](#books-and-chapters) · [Articles and implementation notes](#published-writing)
+
+## Try the retrieval demo
+
+[Open the interactive demo](https://huggingface.co/spaces/ashuenterprise/enterprise-context-demo) to see what changes when a student’s financial records are included in a retrieval request.
+
+1. In the FERPA example, select student `stu-alice` and institution `univ-east`. Enable academic records and shared policies. Leave financial records off and run the filter. Three of seven sample records are allowed.
+2. Enable financial records and run the same example again. Four records are now allowed. Alice’s financial-aid record is the only one added.
+
+The demo displays both allowed and blocked records so you can inspect the decision. All seven are synthetic, and you select the scope yourself. [Read the retrieval design](https://github.com/ashutoshrana/enterprise-rag-patterns/blob/main/docs/implementation-note-02.md).
+
+## Choose a project
 
 | Need | Repository | First thing to verify |
 |---|---|---|
@@ -20,21 +24,40 @@ work together.
 | Preserve context during voice handoffs | [voice-ai-governance](https://github.com/ashutoshrana/voice-ai-governance) | Redaction configuration, Redis behavior, and transfer lifecycle |
 | Escalate uncertain responses or gate a proposed action | [confidence-escalation](https://github.com/ashutoshrana/confidence-escalation) | Difference between post-response evaluation and pre-action checks |
 
-These are implementation tools and reference patterns. Regulatory labels describe intended use cases, not certification or a guarantee of compliance. Scores are heuristics unless calibrated against representative labeled outcomes. See each repository's README, tests, and changelog for supported behavior and unpublished changes; a source branch can differ from its package release.
+For a worked example across libraries, follow the [governed service demo](https://github.com/ashutoshrana/integration-automation-patterns/blob/main/docs/GOVERNED_SERVICE_DEMO.md). It connects retrieval, policy checks, escalation, delivery, and a voice handoff using synthetic data. The [validation notes](https://github.com/ashutoshrana/ashutoshrana/blob/main/RELIABILITY_VALIDATION.md) describe what was tested.
 
-## Try one library
+## Upstream contributions
 
-Use an isolated environment and start from the selected repository's source instructions. Run its documented examples and tests with synthetic data before adding production integrations. A passing test covers its specific scenario; it does not establish all framework/store combinations or production adoption.
+In [OpenMAIC PR #554](https://github.com/THU-MAIC/OpenMAIC/pull/554/files), I updated the classroom director’s summary to distinguish human and agent turns, revised its prompt to route unanswered student questions to an agent, and added tests for the summary labels.
 
-For a combined example, use the [governed service demo](https://github.com/ashutoshrana/integration-automation-patterns/blob/main/docs/GOVERNED_SERVICE_DEMO.md), which connects retrieval, policy checks, escalation, durable delivery, and a voice handoff using synthetic data.
+[Other upstream contributions and historical projects](https://github.com/ashutoshrana/ashutoshrana/blob/main/CONTRIBUTIONS.md)
 
-## Upstream contributions and historical work
+## Books and chapters
 
-[CONTRIBUTIONS.md](CONTRIBUTIONS.md) separates independently maintained libraries from upstream contribution forks. Fork presence does not imply upstream ownership or merged contribution status; inspect individual pull requests and upstream releases.
+### Published books
 
-[ltngoutDemo](https://github.com/ashutoshrana/ltngoutDemo) is a historical static mockup plus a separately configured Lightning Out experiment. [heroku](https://github.com/ashutoshrana/heroku) is a historical workshop placeholder.
+- [From Silos to Synergy: The New Enterprise Landscape](https://www.amazon.com/dp/B0GZC6LNC7) *(co-author, April 2026)* — Covers compliance-aware AI deployment, multi-system orchestration, and enterprise integration patterns for regulated environments.
+
+- [AI Made Simple: The Everyday Guide to Using AI Assistants to Save Time, Work Smarter and Live Better](https://www.amazon.com/dp/B0HNQWJH2Z) *(co-author, October 2026)*
+- [AI for Electric Vehicle Batteries: A Hands-On Python Guide to State of Charge, State of Health, Remaining Life and Smart Charging](https://www.amazon.com/dp/B0HLPBS44W) *(co-author, October 2026)*
+- [TinyML and Edge AI with ESP32 and Raspberry Pi: A Hands-On Guide to Building Intelligent, Offline AI Devices](https://www.amazon.com/dp/B0HJV4LRRK) *(co-author, September 2026)*
+- [AI and Deep Learning with Arduino and Raspberry Pi: A Hands-On Guide to Smart IoT Projects](https://www.amazon.com/dp/B0HJVBVX11) *(co-author, September 2026)*
+
+### Co-authored chapters
+
+| Status | Chapter | Book |
+|---|---|---|
+| Accepted for inclusion | Harnessing Artificial Intelligence for Soil Conservation and Remediation: Navigating the Challenges and Opportunities of Soil Contamination | *Soil Conservation and Remediation Using Artificial Intelligence* |
+| In production | Regulatory Frameworks and Standards in Surgical AI and Robotics | *Digital Twins and Predictive Modeling in Robotic Surgery* |
+| In production | Practical Implementation of Surgical Digital Twins | *Digital Twins and Predictive Modeling in Robotic Surgery* |
 
 ## Published writing
+
+- **Building retrieval controls?** [FERPA-Aware RAG Pipelines: Five Controls to Review Before Deployment](https://dev.to/ashutoshrana/ferpa-compliance-in-rag-pipelines-five-rules-your-enterprise-system-probably-breaks-5762) accompanies the retrieval example above.
+- **Retrying an integration?** [Retry-Safe Event Handling and Action Logging](https://github.com/ashutoshrana/integration-automation-patterns/blob/main/docs/implementation-note-01.md) explains how to recognize a repeated event before applying a business action twice.
+
+<details>
+<summary>All articles and implementation notes</summary>
 
 ### Selected articles
 
@@ -69,19 +92,9 @@ For a combined example, use the [governed service demo](https://github.com/ashut
 - [Note 12 — API Gateway Patterns: The Six Problems Every Production Gateway Must Solve](https://github.com/ashutoshrana/integration-automation-patterns/blob/main/docs/implementation-note-12.md)
 - [Agentic AI Security Trends 2026: Integration and Tool-Safety Perspective](https://github.com/ashutoshrana/integration-automation-patterns/blob/main/docs/agentic-security-trends-2026.md)
 
-## Published books
+</details>
 
-- [From Silos to Synergy: The New Enterprise Landscape](https://www.amazon.com/dp/B0GZC6LNC7) *(co-author, April 2026)* — Covers compliance-aware AI deployment, multi-system orchestration, and enterprise integration patterns for regulated environments.
-
-- [AI Made Simple: The Everyday Guide to Using AI Assistants to Save Time, Work Smarter and Live Better](https://www.amazon.com/dp/B0HNQWJH2Z) *(co-author, October 2026)*
-- [AI for Electric Vehicle Batteries: A Hands-On Python Guide to State of Charge, State of Health, Remaining Life and Smart Charging](https://www.amazon.com/dp/B0HLPBS44W) *(co-author, October 2026)*
-- [TinyML and Edge AI with ESP32 and Raspberry Pi: A Hands-On Guide to Building Intelligent, Offline AI Devices](https://www.amazon.com/dp/B0HJV4LRRK) *(co-author, September 2026)*
-- [AI and Deep Learning with Arduino and Raspberry Pi: A Hands-On Guide to Smart IoT Projects](https://www.amazon.com/dp/B0HJVBVX11) *(co-author, September 2026)*
-
-## Live demos
-
-- [FERPA RAG Compliance Demo](https://huggingface.co/spaces/ashuenterprise/enterprise-context-demo) — live filtering demonstration on HuggingFace Spaces
-
-## Reliability validation
-
-[Implementation, reproducible checks, and validation limits](RELIABILITY_VALIDATION.md) covers the governed workflow across these libraries.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashutoshrana-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/ashutoshr)
+[![Medium](https://img.shields.io/badge/Medium-@rana.ashutosh-black?style=flat&logo=medium)](https://medium.com/@rana.ashutosh)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-citations-4285F4?style=flat&logo=google-scholar)](https://scholar.google.co.in/citations?user=51PebpQAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--5838--1204-A6CE39?style=flat&logo=orcid)](https://orcid.org/0009-0007-5838-1204)
