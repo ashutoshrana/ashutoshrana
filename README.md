@@ -71,7 +71,7 @@ For a combined example, use the [governed service demo](https://github.com/ashut
 
 ## Published books
 
-- [Silos to Synergy: Practical Strategies for Enterprise AI Integration](https://www.amazon.com/dp/B0GX11TVWP) — Covers compliance-aware AI deployment, multi-system orchestration, and enterprise integration patterns for regulated environments.
+- [From Silos to Synergy: The New Enterprise Landscape](https://www.amazon.com/dp/B0GZC6LNC7) *(co-author, April 2026)* — Covers compliance-aware AI deployment, multi-system orchestration, and enterprise integration patterns for regulated environments.
 
 - [AI Made Simple: The Everyday Guide to Using AI Assistants to Save Time, Work Smarter and Live Better](https://www.amazon.com/dp/B0HNQWJH2Z) *(co-author, October 2026)*
 - [AI for Electric Vehicle Batteries: A Hands-On Python Guide to State of Charge, State of Health, Remaining Life and Smart Charging](https://www.amazon.com/dp/B0HLPBS44W) *(co-author, October 2026)*
